@@ -927,7 +927,7 @@
 			"CTeamplayRules::FPlayerCanTakeDamage"
 			{
 				"windows"	"63"
-				"linux" 	"64"
+				"linux" 	"65"
 			}
 			"CTFWeaponBase::FinishReload()"
 			{

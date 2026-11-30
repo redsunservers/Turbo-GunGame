@@ -28,7 +28,7 @@ void SDKCall_Setup()
 	delete gamedata;
 
 
-	gamedata = LoadGameConfigFile("zombie_riot");
+	gamedata = LoadGameConfigFile("turbo_gungame");
 	StartPrepSDKCall(SDKCall_Entity);
 	PrepSDKCall_SetFromConf(gamedata, SDKConf_Signature, "CBaseEntity::SetLocalOrigin");
 	PrepSDKCall_AddParameter(SDKType_Vector, SDKPass_ByRef);

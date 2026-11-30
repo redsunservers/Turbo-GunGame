@@ -12,7 +12,7 @@ enum struct RawHooks
 
 void DHook_Setup()
 {
-	GameData gamedata = LoadGameConfigFile("zombie_riot");
+	GameData gamedata = LoadGameConfigFile("turbo_gungame");
 	
 	if (!gamedata) 
 	{

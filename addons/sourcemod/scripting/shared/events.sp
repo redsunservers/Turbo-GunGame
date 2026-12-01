@@ -36,11 +36,12 @@ public Action OnPlayerDeath(Event event, const char[] name, bool dontBroadcast)
 	int assister = GetClientOfUserId(event.GetInt("assister"));
 
 	bool RankUp = true;
+	bool Derank = false;
 	if(IsValidEntity(i_WeaponKilledWith[victim]))
 	{
 		if(Attributes_Get(i_WeaponKilledWith[victim], Attrib_DerankOnly, 0.0))
 		{
-			RankUp = false;
+			Derank = true;
 		}
 	}
 	b_DiedToFallDamage[victim] = false;
@@ -70,7 +71,7 @@ public Action OnPlayerDeath(Event event, const char[] name, bool dontBroadcast)
 			}
 		}
 	}
-	else
+	if(Derank)
 	{
 		CPrintToChat(attacker,"%s You just deranked %N!!!!", TGG_PREFIX, victim);
 		CPrintToChat(victim,"%s %N just deranked you!!!!", TGG_PREFIX, attacker);

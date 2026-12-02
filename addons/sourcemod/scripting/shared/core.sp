@@ -101,6 +101,8 @@ enum struct SpawnPointInfo
 #include "weapons/weapon_loud_horn.sp"
 #include "weapons/weapon_supersonicpunch.sp"
 #include "weapons/weapon_laming_rampager.sp"
+#include "weapons/weapon_shield.sp"
+#include "weapons/weapon_pingas.sp"
 
 public Plugin myinfo =
 {
@@ -219,6 +221,7 @@ public void OnMapStart()
 	LoudHornMapStart();
 	SuperSonic_Precache();
 	LamingRampager_Precache();
+	PingasMapStart();
 	
 	SpawnPointArray.Clear();
 }

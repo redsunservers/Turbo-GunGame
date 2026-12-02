@@ -103,6 +103,7 @@ enum struct SpawnPointInfo
 #include "weapons/weapon_laming_rampager.sp"
 #include "weapons/weapon_shield.sp"
 #include "weapons/weapon_pingas.sp"
+#include "weapons/weapon_fapper.sp"
 
 public Plugin myinfo =
 {
@@ -222,6 +223,7 @@ public void OnMapStart()
 	SuperSonic_Precache();
 	LamingRampager_Precache();
 	PingasMapStart();
+	FapperMapStart();
 	
 	SpawnPointArray.Clear();
 }
